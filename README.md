@@ -15,7 +15,7 @@ The adapter requires iOS 13.0 or later and Xcode 16 or later, in line with the r
    https://github.com/taurusxteam/taurusx-applovin-adapter-swift-package.git
    ```
 
-3. Choose a published adapter version, for example `1.3.1`, and set the dependency rule to **Up to Next Major Version**.
+3. Choose a published adapter version and the appropriate dependency rule.
 4. Click **Add Package** and add the `TaurusxAppLovinAdapter` product to your app target.
 
 **The TaurusX SDK and AppLovin SDK are included automatically as dependencies. You do not need to add them separately.**

@@ -2,11 +2,6 @@
 
 An iOS adapter for integrating TaurusX ads with AppLovin, distributed through Swift Package Manager (SPM).
 
-> [!IMPORTANT]
-> The public CocoaPods Specs repository becomes read-only on **December 2, 2026**; from that date no new versions can be published through it.
->
-> To continue receiving adapter updates, we recommend using Swift Package Manager. This is the dedicated SPM distribution repository for the TaurusX AppLovin Adapter.
-
 ## Requirements
 
 The adapter requires iOS 13.0 or later and Xcode 16 or later, in line with the requirements of its SDK dependencies.
